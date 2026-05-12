@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boogie's Seafood & Wings — Camden, NJ</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <a class="nav-logo" href="#">Boogie's 🦀</a>
+        <ul class="nav-links">
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#hours">Hours</a></li>
+            <li><a href="#order" class="nav-order-btn">Order Now</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#story" onclick="closeMobileMenu()">Our Story</a>
+        <a href="#menu" onclick="closeMobileMenu()">Menu</a>
+        <a href="#hours" onclick="closeMobileMenu()">Hours</a>
+        <a href="#order" class="mob-order" onclick="closeMobileMenu()">Order Now</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-lines"></div>
+        <div class="hero-content">
+            <span class="hero-tag">📍 Camden, New Jersey</span>
+            <h1>Boogie's<br><span>Seafood</span><br>&amp; Wings</h1>
+            <p class="hero-sub">From scratch. From the heart.</p>
+            <p class="hero-desc">
+            Homemade sauces. Snow crab clusters. Flavorful wings. Soul food every Sunday.
+            Born in Winslow Township, now feeding Camden since 2019.
+            </p>
+            <div class="hero-btns">
+            <a href="#menu" class="btn-primary">See the Menu</a>
+            <a href="#order" class="btn-outline">Order on DoorDash</a>
+            </div>
+            <div class="hero-stats">
+            <div class="hero-stat"><span class="hero-stat-num">4.7★</span><span class="hero-stat-label">Google Rating</span></div>
+            <div class="hero-stat"><span class="hero-stat-num">2019</span><span class="hero-stat-label">Est. Winslow, NJ</span></div>
+            <div class="hero-stat"><span class="hero-stat-num">100%</span><span class="hero-stat-label">Homemade Sauces</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrap">
+        <div class="marquee-track">
+            <span>Snow Crab Clusters</span>
+            <span>Garlic Butter Sauce</span>
+            <span>Sweet Chili Wings</span>
+            <span>Egusi &amp; Fufu</span>
+            <span>Soul Food Sundays</span>
+            <span>Fried PB&amp;J</span>
+            <span>Boogie Sauce</span>
+            <span>Camden NJ</span>
+            <span>Snow Crab Clusters</span>
+            <span>Garlic Butter Sauce</span>
+            <span>Sweet Chili Wings</span>
+            <span>Egusi &amp; Fufu</span>
+            <span>Soul Food Sundays</span>
+            <span>Fried PB&amp;J</span>
+            <span>Boogie Sauce</span>
+            <span>Camden NJ</span>
+        </div>
+    </div>
+
+    <!-- STORY -->
+    <section class="story" id="story">
+        <div class="section-inner">
+            <div class="story-grid">
+            <div class="story-text">
+                <p class="section-label">Our Story</p>
+                <h2 class="section-title" style="color:white;">Started From Home.<br>Now We're Here.</h2>
+                <p>Ashlie Brown — "Boogie" to her friends — grew up in Winslow, NJ surrounded by family cooks. She learned recipes young, always asking <em>"How did you make that?"</em></p>
+                <p>When the pandemic hit in 2020 and she was home with an infant, she posted a photo of a crab platter online. The rest is Camden history.</p>
+                <div class="story-quote">
+                <p>"The picture looked horrible. There was no presentation at all, but the flavors were there and I just was so happy about doing it."</p>
+                <cite>— Ashlie Brown, Founder</cite>
+                </div>
+                <p>She drove all over South Jersey for $3 delivery charges before customers were lining up outside her townhouse. In 2023, she opened the brick-and-mortar at 116 N. 3rd St., Camden — and brought childhood friend Christy Williams along for the ride.</p>
+            </div>
+            <div class="story-card">
+                <p style="font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--gold);letter-spacing:2px;margin-bottom:1.5rem;">The Journey</p>
+                <div class="story-milestone">
+                <span class="milestone-year">2019</span>
+                <div class="milestone-text"><strong>Boogie's is born</strong>Side hustle from home in Winslow Township, NJ. Homemade crab platters delivered across South Jersey.</div>
+                </div>
+                <div class="story-milestone">
+                <span class="milestone-year">2020</span>
+                <div class="milestone-text"><strong>The pandemic pivot</strong>Left her office job at Independence Blue Cross. Customers lined up outside her townhouse.</div>
+                </div>
+                <div class="story-milestone">
+                <span class="milestone-year">2022</span>
+                <div class="milestone-text"><strong>Saving up</strong>Socked away earnings, scouted locations in Camden. Found a fully-equipped spot on 3rd Street.</div>
+                </div>
+                <div class="story-milestone">
+                <span class="milestone-year">2023</span>
+                <div class="milestone-text"><strong>Brick &amp; mortar opens</strong>Grand opening March 25, 2023 at 116 N. 3rd St, Camden. Featured in the Philadelphia Inquirer.</div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu" id="menu">
+        <div class="section-inner">
+            <p class="section-label">What We Serve</p>
+            <h2 class="section-title">The Menu</h2>
+
+            <div class="menu-tabs">
+            <button class="menu-tab active" onclick="filterMenu('all', this)">All</button>
+            <button class="menu-tab" onclick="filterMenu('seafood', this)">🦀 Seafood</button>
+            <button class="menu-tab" onclick="filterMenu('wings', this)">🍗 Wings</button>
+            <button class="menu-tab" onclick="filterMenu('soul', this)">🍲 Soul Food</button>
+            <button class="menu-tab" onclick="filterMenu('sweet', this)">🍩 Sweet Treats</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+
+            <div class="menu-card" data-cat="seafood">
+                <div class="menu-card-icon">🦀</div>
+                <span class="badge">Fan Favorite</span>
+                <h3>Snow Crab Clusters</h3>
+                <p>2 clusters (5–8oz each), steamed and doused in your choice of signature sauce. Includes corn or potatoes.</p>
+                <div class="sauce-chips">
+                <span class="sauce-chip">House Sauce</span>
+                <span class="sauce-chip">Garlic Butter</span>
+                <span class="sauce-chip">Mild or Spicy</span>
+                </div>
+                <p class="price">Platter includes 2 sides</p>
+            </div>
+
+            <div class="menu-card" data-cat="seafood">
+                <div class="menu-card-icon">🦐</div>
+                <h3>Shrimp Platter</h3>
+                <p>Seasoned shrimp cooked in house or garlic butter sauce — mild or spicy. Served with 2 sides.</p>
+                <div class="sauce-chips">
+                <span class="sauce-chip">House Sauce</span>
+                <span class="sauce-chip">Garlic Butter</span>
+                </div>
+                <p class="price">Includes 2 sides</p>
+            </div>
+
+            <div class="menu-card" data-cat="seafood">
+                <div class="menu-card-icon">🐚</div>
+                <h3>Steamed Clams</h3>
+                <p>One dozen steamed clams in house or garlic butter sauce, mild or spicy. Comes with corn and 1 potato.</p>
+                <div class="sauce-chips">
+                <span class="sauce-chip">House Sauce</span>
+                <span class="sauce-chip">Garlic Butter</span>
+                </div>
+                <p class="price">Includes corn + potato</p>
+            </div>
+
+            <div class="menu-card" data-cat="wings">
+                <div class="menu-card-icon">🍗</div>
+                <span class="badge">Daily</span>
+                <h3>Boogie's Wings</h3>
+                <p>Tossed in your choice of 9 homemade sauces. Every sauce is made from scratch — only Ashlie has the recipes.</p>
+                <div class="sauce-chips">
+                <span class="sauce-chip">Buffalo</span>
+                <span class="sauce-chip">Garlic Parm</span>
+                <span class="sauce-chip">Sweet Chili</span>
+                <span class="sauce-chip">Honey Hot</span>
+                <span class="sauce-chip">Honey BBQ</span>
+                <span class="sauce-chip">Boogie Sauce ★</span>
+                <span class="sauce-chip">Crab Sauce +$3</span>
+                </div>
+            </div>
+
+            <div class="menu-card" data-cat="soul">
+                <div class="menu-card-icon">🍲</div>
+                <span class="badge">Sundays</span>
+                <h3>Soul Food Platter</h3>
+                <p>Classic soul food made with love every Sunday. Reviewers call it the best soul food in South Jersey.</p>
+                <p class="price">~$10–$20 per person</p>
+            </div>
+
+            <div class="menu-card" data-cat="soul">
+                <div class="menu-card-icon">🌍</div>
+                <h3>Egusi &amp; Fufu</h3>
+                <p>Nigerian dishes Ashlie learned from the women she worked with. Authentic, flavorful, and unlike anywhere else in Camden.</p>
+            </div>
+
+            <div class="menu-card" data-cat="sweet">
+                <div class="menu-card-icon">🥜</div>
+                <span class="badge">Must Try</span>
+                <h3>Fried PB&amp;J</h3>
+                <p>A peanut butter &amp; jelly sandwich, deep fried. The most-talked-about item on the menu. You have to try it.</p>
+            </div>
+
+            <div class="menu-card" data-cat="sweet">
+                <div class="menu-card-icon">🍋</div>
+                <h3>Homemade Lemonade</h3>
+                <p>Mixed berry lemonade with an edible flower. 100% homemade — just like everything else here.</p>
+            </div>
+
+            <div class="menu-card" data-cat="sweet">
+                <div class="menu-card-icon">🧇</div>
+                <h3>Funnel Cake Cookies</h3>
+                <p>Another Boogie's original — the funnel cake cookie. Sweet, crispy, and uniquely Boogie's.</p>
+            </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HOURS & LOCATION -->
+    <section class="info-section" id="hours">
+        <div class="section-inner">
+            <div class="info-grid">
+            <div>
+                <p class="section-label" style="color:rgba(212,172,13,0.8);">When We're Open</p>
+                <h2 class="section-title">Hours</h2>
+                <div class="hours-list">
+                <div class="hours-row"><span class="day">Monday</span><span class="time">2:00 PM – 10:00 PM</span></div>
+                <div class="hours-row"><span class="day">Tuesday</span><span class="time closed">Closed</span></div>
+                <div class="hours-row"><span class="day">Wednesday</span><span class="time closed">Closed</span></div>
+                <div class="hours-row"><span class="day">Thursday</span><span class="time">2:00 PM – 10:00 PM</span></div>
+                <div class="hours-row"><span class="day">Friday</span><span class="time">2:00 PM – 12:00 AM</span></div>
+                <div class="hours-row"><span class="day">Saturday</span><span class="time">2:00 PM – 12:00 AM</span></div>
+                <div class="hours-row"><span class="day">Sunday</span><span class="time">2:00 PM – 9:00 PM <span style="color:var(--gold);font-size:0.78rem;"> ★ Soul Food Day</span></span></div>
+                </div>
+            </div>
+            <div>
+                <p class="section-label" style="color:rgba(212,172,13,0.8);">Find Us</p>
+                <h2 class="section-title">Location</h2>
+                <div class="location-card">
+                <h3>116 N. 3rd Street</h3>
+                <p>Camden, NJ 08102<br>Downtown Camden</p>
+                <br>
+                <p><a href="https://www.doordash.com/store/boogies-seafood-camden-26072163/" target="_blank">🛵 Order on DoorDash</a></p>
+                <p style="margin-top:0.5rem;"><a href="https://www.instagram.com/boogiesseafood/" target="_blank">📸 Follow on Instagram @boogiesseafood</a></p>
+                <p style="margin-top:0.5rem;"><a href="https://www.facebook.com/boogies.seafood.2025" target="_blank">📘 Facebook: @boogies.seafood.2025</a></p>
+                </div>
+                <div style="margin-top:1.5rem;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:1.5rem;">
+                <p style="color:var(--gold);font-weight:700;font-size:0.85rem;margin-bottom:0.5rem;">🎓 Student Discount</p>
+                <p style="color:rgba(255,255,255,0.6);font-size:0.88rem;">Rutgers, Rowan &amp; Camden students save 15% off with valid student ID.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="order">
+        <div class="section-inner">
+            <h2>Ready to Eat?</h2>
+            <p>Order online, come in, or follow us for daily specials and updates.</p>
+            <a href="https://www.doordash.com/store/boogies-seafood-camden-26072163/" target="_blank" class="cta-btn">Order on DoorDash</a>
+            <a href="https://www.instagram.com/boogiesseafood/" target="_blank" class="cta-btn-outline">Follow on Instagram</a>
+        </div>
+    </section>
+
+    <!-- FLOATING DEV BADGE -->
+    <a class="dev-badge" href="#developer">
+        <div class="dev-badge-dot">JT</div>
+        <div class="dev-badge-text">
+            <span class="label">Built by</span>
+            <span class="name">Jay Tech</span>
+        </div>
+    </a>
+
+    <!-- DEVELOPER SECTION -->
+    <section class="dev-section" id="developer" style="padding: 5rem 2rem;">
+        <div class="dev-inner">
+            <div class="dev-left">
+            <p class="section-label">The Developer</p>
+            <h2>Built by<br>Jay Tech</h2>
+            <p>This website was designed and developed by Jay Tech, a web developer passionate about helping local businesses build a strong online presence.</p>
+            <p style="margin-top:1rem;">Interested in a website for your business? Reach out and let's make it happen.</p>
+            </div>
+            <div class="dev-card">
+            <div class="dev-card-top">
+                <div class="dev-avatar">JT</div>
+                <div>
+                <h3>Jay Tech</h3>
+                <p>Web Developer &amp; Designer</p>
+                </div>
+            </div>
+            <div class="dev-links">
+                <a class="dev-link" href="https://www.facebook.com/jaytech.0001" target="_blank">
+                <div class="dev-link-icon fb">f</div>
+                <div class="dev-link-text">
+                    <span class="platform">Facebook</span>
+                    <span class="handle">jaytech.0001</span>
+                </div>
+                </a>
+                <a class="dev-link" href="https://www.linkedin.com/in/jaytech01" target="_blank">
+                <div class="dev-link-icon li">in</div>
+                <div class="dev-link-text">
+                    <span class="platform">LinkedIn</span>
+                    <span class="handle">jaytech01</span>
+                </div>
+                </a>
+            </div>
+            <a class="dev-cta" href="https://www.facebook.com/jaytech.0001" target="_blank">Get Your Website →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">Boogie's Seafood & Wings</div>
+        <div class="social-bar">
+            <a class="social-link" href="https://www.instagram.com/boogiesseafood/" target="_blank" title="Instagram">IG</a>
+            <a class="social-link" href="https://www.facebook.com/boogies.seafood.2025" target="_blank" title="Facebook">FB</a>
+            <a class="social-link" href="https://www.doordash.com/store/boogies-seafood-camden-26072163/" target="_blank" title="DoorDash">DD</a>
+        </div>
+        <div class="footer-links">
+            <a href="#story">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#hours">Hours</a>
+            <a href="#order">Order</a>
+        </div>
+        <p>116 N. 3rd Street, Camden, NJ 08102 &nbsp;|&nbsp; Est. 2019</p>
+        <p style="margin-top:0.5rem;">© 2025 Boogie's Seafood and Wings. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function filterMenu(cat, btn) {
+            document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+            btn.classList.add('active');
+            document.querySelectorAll('.menu-card').forEach(card => {
+            card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
+            });
+        }
+        
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('open');
+            mobileMenu.classList.toggle('open');
+        });
+        
+        function closeMobileMenu() {
+            hamburger.classList.remove('open');
+            mobileMenu.classList.remove('open');
+        }
+    </script>
+
+</body>
+</html>
